@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GymLog Privacy Policy</title>
+<style>
+  :root { --bg:#F3F1EB; --card:#FFFFFF; --text:#2A2B26; --muted:#6E6F66; --green:#3A735B; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px 20px 64px; }
+  nav { font-size:15px; margin-bottom:28px; }
+  nav a { margin-right:16px; }
+  a { color:var(--green); }
+  h1 { font-size:34px; line-height:1.15; margin:0 0 6px; }
+  h2 { font-size:21px; margin:36px 0 8px; }
+  .muted { color:var(--muted); font-size:15px; margin:0 0 24px; }
+  .card { background:var(--card); border-radius:16px; padding:18px 20px; margin:16px 0; }
+  ul { padding-left:22px; }
+  li { margin:4px 0; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:16px; overflow:hidden; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid #E6E3DA; }
+  th { background:#E9E6DD; }
+  tr:last-child td { border-bottom:none; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">GymLog</a><a href="privacy">Privacy Policy</a><a href="support">Support</a></nav>
+
+<h1>Privacy Policy</h1>
+<p class="muted">GymLog: Workout Tracker · Effective December 13, 2026</p>
+
+<div class="card">
+  <strong>In short:</strong> GymLog keeps your workouts on your iPhone. If you sign in, they are also saved to your account in the cloud so you can use them on another iPhone. If you allow it, what you say to log a set is sent as text to an AI service to turn it into sets. There are no ads, no tracking and no analytics, and your data is never sold.
+</div>
+
+<p>This policy explains what GymLog (“the app”, “we”) collects, why, who it is shared with, and how you can delete it. GymLog is made by an independent developer. Questions: <a href="mailto:dhritivarma1994@gmail.com">dhritivarma1994@gmail.com</a>.</p>
+
+<h2>1. Using GymLog without an account</h2>
+<p>If you tap <strong>Continue without account</strong>, everything you enter (workouts, exercises, sets, notes, muscle groups, body weight, height, date of birth, sex and units) is stored only on your iPhone. Nothing is sent to us. Voice logging works with a basic parser that runs on your iPhone. If you delete the app, this data is deleted with it.</p>
+
+<h2>2. Signing in</h2>
+<p>You can sign in with Apple or Google. We never see or store a password.</p>
+<ul>
+  <li><strong>What we receive:</strong> an account identifier, your email address, and your name if your sign-in provider shares it. With Sign in with Apple you can choose Hide My Email; we then receive a private relay address from Apple.</li>
+  <li><strong>Why:</strong> to create your account and keep your workouts in it.</li>
+  <li>Apple or Google handles the sign-in itself under its own privacy policy.</li>
+</ul>
+
+<h2>3. Data saved to your account</h2>
+<p>When you are signed in, the app syncs the following to our cloud database so it is backed up and available on any iPhone where you sign in:</p>
+<ul>
+  <li>Workouts: names, dates, start and finish times, notes</li>
+  <li>Exercises and muscle groups you create or edit, and their settings</li>
+  <li>Sets: weight, reps, duration, and whether each set was typed or logged by voice</li>
+  <li>Body details you choose to add: body weight log, height, date of birth, sex</li>
+  <li>Your unit choices (lb or kg, ft-in or cm)</li>
+  <li>A daily count of voice logs, used to apply the daily voice-AI limit</li>
+</ul>
+<p>The database is provided by Supabase. Data travels over encrypted connections (HTTPS), and the database only lets each account read and change its own rows.</p>
+
+<h2>4. Voice logging and AI</h2>
+<p>Voice logging starts only when you tap the microphone, and listening stops by itself when you pause.</p>
+<ul>
+  <li><strong>Speech to text:</strong> Apple’s speech recognition turns your words into text, on your iPhone where the iPhone supports it. GymLog does not record or keep the audio.</li>
+  <li><strong>AI (only when signed in, and only if you allow it):</strong> the first time you use the microphone while signed in, GymLog asks whether to use AI. If you tap <strong>Allow</strong>, each voice log sends to our server function: the text of what you said, the names and types of your exercises and muscle groups, your units, and your most recent sets. Our function passes these to <strong>Anthropic’s Claude</strong>, which returns the sets it heard. Your email address and name are not sent to Anthropic.</li>
+  <li>Anthropic processes this data to provide the service to us and, under its commercial terms, does not use it to train its models.</li>
+  <li>You always see the sets before they are saved. If you tap <strong>Use Offline Parser</strong>, or turn <strong>Voice AI</strong> off in Profile at any time, nothing is sent to the AI and voice logging uses the basic parser on your iPhone instead.</li>
+</ul>
+
+<h2>5. Who we share data with</h2>
+<table>
+  <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+  <tr><td>Apple</td><td>Sign in with Apple; speech recognition</td><td>Signing in; turning speech into text</td></tr>
+  <tr><td>Google</td><td>Sign in with Google</td><td>Signing in</td></tr>
+  <tr><td>Supabase</td><td>Your account and the data in section 3</td><td>Storing and syncing your account</td></tr>
+  <tr><td>Anthropic</td><td>The voice-log data in section 4, only if you allow Voice AI</td><td>Turning what you said into sets</td></tr>
+</table>
+<p>We do not sell your data, share it for advertising, or use it to track you across other apps or websites. GymLog contains no ads, analytics or tracking tools.</p>
+
+<h2>6. Keeping, exporting and deleting your data</h2>
+<ul>
+  <li><strong>Export:</strong> Profile › Data › Export All Data makes CSV files of your sets and body weights that you can save or share.</li>
+  <li><strong>Log Out:</strong> uploads anything not yet saved, then removes your workouts from this iPhone. They stay in your account until you delete it.</li>
+  <li><strong>Delete Account:</strong> Profile › Data › Delete Account permanently deletes your account and all its data from our cloud database and from this iPhone. For Sign in with Apple accounts, GymLog also revokes its access to your Apple ID. This cannot be undone.</li>
+  <li>Otherwise we keep your account data for as long as your account exists.</li>
+  <li>You can also email us to ask for a copy of your data or for deletion.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>GymLog is not directed to children under 13, and we do not knowingly collect data from them. If you believe a child has created an account, email us and we will delete it.</p>
+
+<h2>8. Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, export or delete your personal data, or to object to how it is used. You can do most of this in the app (section 6), or email us and we will respond within 30 days.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, we will update the date at the top of this page. If a change affects how your data is shared, the app will tell you before it applies.</p>
+
+<h2>10. Contact</h2>
+<p><a href="mailto:dhritivarma1994@gmail.com">dhritivarma1994@gmail.com</a></p>
+</main>
+</body>
+</html>
