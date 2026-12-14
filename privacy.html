@@ -30,7 +30,7 @@
 <nav><a href="./">GymLog</a><a href="privacy">Privacy Policy</a><a href="support">Support</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="muted">GymLog: Workout Tracker · Effective December 13, 2026</p>
+<p class="muted">GymLog: Workout Tracker · Effective December 14, 2026</p>
 
 <div class="card">
   <strong>In short:</strong> GymLog keeps your workouts on your iPhone. If you sign in, they are also saved to your account in the cloud so you can use them on another iPhone. If you allow it, what you say to log a set is sent as text to an AI service to turn it into sets. There are no ads, no tracking and no analytics, and your data is never sold.
@@ -39,7 +39,7 @@
 <p>This policy explains what GymLog (“the app”, “we”) collects, why, who it is shared with, and how you can delete it. GymLog is made by Dhriti Varma, an independent developer, who is responsible for your data in the app. Questions: <a href="mailto:dhritivarma1994@gmail.com">dhritivarma1994@gmail.com</a>.</p>
 
 <h2>1. Using GymLog without an account</h2>
-<p>If you tap <strong>Continue without account</strong>, everything you enter (workouts, exercises, sets, notes, muscle groups, body weight, height, date of birth, sex and units) is stored only on your iPhone. Nothing is sent to us. Voice logging works with a basic parser that runs on your iPhone. If you delete the app, this data is deleted with it.</p>
+<p>If you tap <strong>Continue without account</strong>, everything you enter (workouts, exercises, sets, notes, muscle groups, body weight, height, date of birth, sex and units) is stored only on your iPhone. Nothing is sent to us. Voice logging is not available without an account, because it uses AI (section 4). If you delete the app, this data is deleted with it.</p>
 
 <h2>2. Signing in</h2>
 <p>You can sign in with Apple or Google. We never see or store a password.</p>
@@ -65,9 +65,9 @@
 <p>Voice logging starts only when you tap the microphone, and listening stops by itself when you pause.</p>
 <ul>
   <li><strong>Speech to text:</strong> Apple’s speech recognition turns your words into text, on your iPhone where the iPhone supports it. GymLog does not record or keep the audio.</li>
-  <li><strong>AI (only when signed in, and only if you allow it):</strong> the first time you use the microphone while signed in, GymLog asks whether to use AI. If you tap <strong>Allow</strong>, each voice log sends to our server function: the text of what you said, the names and types of your exercises and muscle groups, your units, and your most recent sets. Our function passes these to <strong>Anthropic’s Claude</strong>, which returns the sets it heard. Your email address and name are not sent to Anthropic.</li>
+  <li><strong>AI (only when signed in, and only if you allow it):</strong> voice logging uses AI to turn what you said into sets, so it needs an account and an internet connection. The first time you use the microphone while signed in, GymLog asks “Use AI for Voice Logging?”. If you tap <strong>Allow</strong>, each voice log sends to our server function: the text of what you said, the names and types of your exercises and muscle groups, your units, and your most recent sets. Our function passes these to <strong>Anthropic’s Claude</strong>, which returns the sets it heard. Your email address and name are not sent to Anthropic.</li>
   <li>Anthropic processes this data to provide the service to us and, under its commercial terms, does not use it to train its models.</li>
-  <li>You always see the sets before they are saved. If you tap <strong>Use Offline Parser</strong>, or turn <strong>Voice AI</strong> off in Profile at any time, nothing is sent to the AI and voice logging uses the basic parser on your iPhone instead.</li>
+  <li>You always see the sets before they are saved. If you tap <strong>Don’t Allow</strong>, or turn <strong>Voice Logging</strong> off in Profile › Data at any time, nothing is sent to the AI and voice logging stays off. You can always type your sets instead.</li>
 </ul>
 
 <h2>5. Who we share data with</h2>
@@ -76,7 +76,7 @@
   <tr><td>Apple</td><td>Sign in with Apple; speech recognition</td><td>Signing in; turning speech into text</td></tr>
   <tr><td>Google</td><td>Sign in with Google</td><td>Signing in</td></tr>
   <tr><td>Supabase</td><td>Your account and the data in section 3</td><td>Storing and syncing your account</td></tr>
-  <tr><td>Anthropic</td><td>The voice-log data in section 4, only if you allow Voice AI</td><td>Turning what you said into sets</td></tr>
+  <tr><td>Anthropic</td><td>The voice-log data in section 4, only if you allow Voice Logging</td><td>Turning what you said into sets</td></tr>
 </table>
 <p>We do not sell your data, share it for advertising, or use it to track you across other apps or websites. GymLog contains no ads, analytics or tracking tools.</p>
 
